@@ -1,4 +1,4 @@
-## Senior Fullstack AI Engineer
+## Senior Software Engineer
 
 Founding Engineer at **Entropy Systems** · Barcelona, Spain · EU
 
