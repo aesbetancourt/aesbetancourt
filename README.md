@@ -22,7 +22,9 @@ As a founding engineer at **Entropy Systems**, I've shaped the architecture of o
 **Data:** PostgreSQL, MongoDB, Redis, RabbitMQ
 **Infra:** Docker, CI/CD, NGINX, Linux
 
-### Links
+### Let's connect
+
+Always open to interesting problems. Currently open to new roles — remote (EU) or Barcelona. Feel free to reach out.
 
 [![Website](https://img.shields.io/badge/aesbetancourt.dev-18181b?style=flat&logo=google-chrome&logoColor=white)](https://aesbetancourt.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aesbetancourt)
