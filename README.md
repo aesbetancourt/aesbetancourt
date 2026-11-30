@@ -15,10 +15,10 @@ Software engineer and founding engineer at **Entropy Systems**, with a full-stac
 
 ### What I build on my own
 
-- [**docreader**](https://github.com/aesbetancourt/docreader): AI agents that read your documents and show their sources.
 - [**Charrette**](https://github.com/aesbetancourt/charrette): a practice tool for software architecture, with an AI reviewer. [Website](https://aesbetancourt.dev/charrette/)
-- [**docspawner**](https://github.com/aesbetancourt/docspawner): Typst template and JSON data in, PDF out, in one HTTP call. [Website](https://aesbetancourt.dev/docspawner/)
 - [**Blueprints**](https://github.com/aesbetancourt/blueprints): a local-first desktop workspace for specs, notes and diagrams. [Website](https://aesbetancourt.dev/blueprints/)
+- [**docreader**](https://github.com/aesbetancourt/docreader): AI agents that read your documents and show their sources.
+- [**docspawner**](https://github.com/aesbetancourt/docspawner): Typst template and JSON data in, PDF out, in one HTTP call. [Website](https://aesbetancourt.dev/docspawner/)
 
 ### What I build with
 
