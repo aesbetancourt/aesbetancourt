@@ -1,30 +1,35 @@
-## Senior Software Engineer
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="I build AI products with the people who use them." width="100%">
+</picture>
+</p>
 
-Founding Engineer at **Entropy Systems** · Barcelona, Spain · EU
+Software engineer and founding engineer at **Entropy Systems**, with a full-stack background. Based in Europe, EU citizen.
 
-I specialize in architecting scalable distributed systems with TypeScript, Python, and AI-assisted engineering. I build full-stack products — from React frontends to Node.js/Python backends — deployed across AWS and GCP.
+### How I work
 
-As a founding engineer at **Entropy Systems**, I've shaped the architecture of our SaaS products for ISO standards auditing from day one. They're now used by ~40 client companies.
+- **With customers.** I gather requirements directly with client companies, and work with leadership and the product team on what to build. Then I measure the result with SQL dashboards.
+- **With AI.** My rule: LLMs for free text, deterministic code for exact numbers, and human review by risk. I have run LLM agents in production for more than two years.
+- **In production.** I own what I ship: 12 services on AWS and GCP at 99.9% uptime, written test-first and released daily.
 
-### What I do
+### What I build on my own
 
-- Design and build distributed, event-driven architectures using serverless and containerized patterns
-- Integrate LLMs into enterprise workflows — agent orchestration, document processing, conversational AI
-- Lead shift-left engineering practices: strict typing, automated testing, and security from day one
-- Guide AI coding agents and audit generated code for structural integrity at scale
+- [**docreader**](https://github.com/aesbetancourt/docreader): AI agents that read your documents and show their sources.
+- [**Charrette**](https://github.com/aesbetancourt/charrette): a practice tool for software architecture, with an AI reviewer. [Website](https://aesbetancourt.dev/charrette/)
+- [**docspawner**](https://github.com/aesbetancourt/docspawner): Typst template and JSON data in, PDF out, in one HTTP call. [Website](https://aesbetancourt.dev/docspawner/)
+- [**Blueprints**](https://github.com/aesbetancourt/blueprints): a local-first desktop workspace for specs, notes and diagrams. [Website](https://aesbetancourt.dev/blueprints/)
 
-### Core Stack
+### What I build with
 
-**Languages:** TypeScript, JavaScript, Python
-**Frontend:** React, Next.js, Vite
-**Backend:** Node.js, Fastify, Express.js, FastAPI
-**Cloud:** AWS (Bedrock, Lambda, EC2, S3, RDS, SQS, EventBridge), GCP (Cloud Run, Cloud Functions)
-**Data:** PostgreSQL, MongoDB, Redis, RabbitMQ
-**Infra:** Docker, CI/CD, NGINX, Linux
+- **AI:** LLM agents, multi-agent systems, RAG, human-in-the-loop design, AWS Bedrock, GCP Vertex AI
+- **Product:** TypeScript, Python, SQL, React, Next.js, Node.js, Fastify, FastAPI
+- **Data:** PostgreSQL, Redis, MongoDB, DynamoDB, RabbitMQ
+- **Cloud:** AWS, GCP, Docker, CI/CD, event-driven and serverless architecture
+- **Trust:** multi-tenant access control, OpenID Connect, passkeys, GDPR, EU AI Act
 
-### Let's connect
+### Let’s build something
 
-Always open to interesting problems. Currently open to new roles — remote (EU) or Barcelona. Feel free to reach out.
+Open to new roles across Europe.
 
-[![Website](https://img.shields.io/badge/aesbetancourt.dev-18181b?style=flat&logo=google-chrome&logoColor=white)](https://aesbetancourt.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/aesbetancourt)
+[aesbetancourt.dev](https://aesbetancourt.dev) · [LinkedIn](https://www.linkedin.com/in/aesbetancourt/)
